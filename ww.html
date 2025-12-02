@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="jan.css" />
+    
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+        
+        <!-- EmailJS SDK (ADDED FOR DATABASE & EMAIL) -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    </head>
+
+    <body>
+    <!-- header starts here -->
+        <header>
+            <div class="header-container">
+            <!-- a wrapper for our logo -->
+                <div class="logo-wrapper">
+                    <div class="logo-image-wrapper">
+                        <img src="https://d4.alternativeto.net/0-hri_WCH1icsgL8PEE182XiP4x-zzUMGbNu5WkPVuk/rs:fit:1200:1200:0/g:ce:0:0/YWJzOi8vZGlzdC9zL3Byb2dyYW1pei1jb21fNTQ4MDU2X2Z1bGwuanBn.jpg"/>
+                </div>
+                <a class="logo-text" href="#">Omar</a>
+            </div>
+
+            <!-- used to create hamburger menu for mobile, initially hidden -->
+            <label class="hamburger-menu" for="menu-button">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </label>
+
+           <!-- apply styles for mobile menu based on whether checkbox is checked or not -->
+               <input type="checkbox" id="menu-button" />
+
+         <!-- navigation links for different sections -->
+          <nav class="main-navbar">
+                  <ul>
+                       <li><a href="#home-section">HOME</a></li>
+                       <li><a href="#about-section">ABOUT</a></li>
+                       <li><a href="#experience-section">EXPERIENCE</a></li>
+                       <li><a href="#project-section">PROJECT</a></li>
+                       <li><a href="#contact-section">CONTACT</a></li>
+
+                     </ul>
+           </nav>
+                   </div>
+</header>
+
+       <!-- main starts here. -->
+
+<main class="container">
+       <!-- hero section begins here  -->
+ <section class="section section-hero" id="home-section">
+     <!-- hero section content wrapper  -->
+     <div class="hero-section-content">
+         <h1>Designer, Learner, Frontend and Backend Developer</h1>
+         <p class="tag-line">
+             On a mission to discover my next great adventure.
+         </p>
+
+         <div class="profile-wrapper">
+             <img
+                 src="profile.jpg"
+                 alt="Profile Picture"
+             />
+         </div>
+
+         <h2>Omar Denge</h2>
+
+         <!-- wraps all the social icons  -->
+         <div class="social-icons-wrapper">
+            <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/yourusername" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://twitter.com/yourusername" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/yourusername" target="_blank"><i class="fab fa-linkedin"></i></a>
+         </div>
+     </div>
+ </section>
+
+ <!-- about section starts here -->
+ <section class="section section-about" id="about-section">
+     <!-- about section content wrapper -->
+     <div class="section-content">
+         <h2 class="section-heading">About</h2>
+         <h3 class="section-tag-line">Hi, I'm Omar Denge!</h3>
+         <p>
+            I specialize in building responsive websites using HTML , CSS and javascript. With a solid foundation in Java and C++, I approach web development with a problem-solving mindset and a keen eye for design.
+        Dedicated to crafting seamless digital experiences, I prioritize usability and user satisfaction in every project. My insatiable curiosity drives me to continuously hone my skills and explore new technologies.
+            If you are looking for a developer to bring your ideas to life, feel free to reach out!
+    </div>
+</section>
+         </p>
+     </div>
+ </section>
+
+ <!-- experience section starts here -->
+ <section class="section section-experience" id="experience-section">
+     <!-- experience section content wrapper -->
+     <div class="section-content">
+         <h2 class="section-heading">Experience</h2>
+
+         <!-- experience card wrapper -->
+         <div class="experience-card-wrapper">
+             <!-- first experience card -->
+             <div class="experience-card">
+                 <div class="card-image-wrapper">
+                     <img
+                         src="https://img.icons8.com/?size=80&id=IZaAaqvd1lkp&format=png"
+                         alt=""
+                     />
+                 </div>
+                 <h3 class="card-title">Designer</h3>
+                 <p class="card-content">
+                     I create clean design pattern, prioritize
+                     thoughtful interactions, and value simple
+                     content structure.
+                 </p>
+                 <ul>
+                     <li class="list-heading">Design Tools</li>
+                     <li>Figma</li>
+                     <li>Font Awesome</li>
+                     <li>Pen & Paper</li>
+                     <li>Sketch</li>
+                     <li>Webflow</li>
+                 </ul>
+             </div>
+
+             <!-- second experience card -->
+             <div class="experience-card">
+                 <div class="card-image-wrapper">
+                     <img
+                         src="https://img.icons8.com/?size=80&id=yohRjTe8K5Gv&format=png"
+                         alt=""
+                     />
+                 </div>
+                 <h3 class="card-title">Developer</h3>
+                 <p class="card-content">
+                     I like to develop the designs, love to code
+                     things from scratch, and enjoy bringing new
+                     ideas to life.
+                 </p>
+                 <ul>
+                     <li class="list-heading">Dev Tools</li>
+                     <li>Vercel</li>
+                     <li>Bootstrap</li>
+                     <li>Github</li>
+                     <li>Terminal</li>
+                     <li>Atom</li>
+                 </ul>
+             </div>
+
+             <!-- third experience card -->
+             <div class="experience-card">
+                 <div class="card-image-wrapper">
+                     <img
+                         src="https://img.icons8.com/?size=80&id=OBqi6P3ukGoL&format=png"
+                         alt=""
+                     />
+                 </div>
+                 <h3 class="card-title">Coder</h3>
+                 <p class="card-content">
+                     I am very dedicated to coding, exploring new
+                     technologies, and enhancing my programming
+                     skills.
+                 </p>
+                 <ul>
+                     <li class="list-heading">Coding Tools</li>
+                     <li>IDEs</li>
+                     <li>Version Control</li>
+                     <li>Code Editors</li>
+                     <li>Debugging Tools</li>
+                     <li>Code Reviews</li>
+                 </ul>
+             </div>
+         </div>
+     </div>
+ </section>
+
+ <!-- project section starts here  -->
+ <section class="section section-project" id="project-section">
+     <!-- project section content wrapper  -->
+     <div class="section-content">
+         <h2 class="section-heading">Project</h2>
+         <h3 class="section-tag-line">
+             Here are a few past projects I've worked on.
+         </h3>
+
+         <!-- project card wrapper  -->
+         <div class="project-card-wrapper">
+             <!-- first project card -->
+             <div class="project-card project-card-1">
+                 <p>
+                     Fully flexible and resposive web app for
+                     e-commerce website.
+                 </p>
+             </div>
+
+             <!-- second project card  -->
+             <div class="project-card project-card-2">
+                 <p>
+                     Fully flexible and responsive web app for
+                     e-commerce website.
+                 </p>
+             </div>
+
+             <!-- third project card -->
+             <div class="project-card project-card-3">
+                 <p>
+                     Fully flexible and responsive web app for
+                     e-commerce website.
+                 </p>
+             </div>
+
+             <!-- fourth project card -->
+             <div class="project-card project-card-4">
+                 <p>
+                     Fully flexible and responsive web app for
+                     e-commerce website.
+                 </p>
+             </div>
+
+             <!-- fifth project card -->
+             <div class="project-card project-card-5">
+                 <p>
+                     Fully flexible and responsive web app for
+                     e-commerce website.
+                 </p>
+             </div>
+
+             <!-- sixth project card -->
+             <div class="project-card project-card-6">
+                 <p>
+                     Fully flexible and responsive web app for
+                     e-commerce website.
+                 </p>
+             </div>
+         </div>
+     </div>
+ </section>
+
+ <!-- contact section begins here -->
+ <section class="section section-contact" id="contact-section">
+
+     <!-- contact section wrapper  -->
+     <div class="section-content">
+         <h2 class="section-heading">Contact</h2>
+
+         <form action="#">
+
+             <!-- form field wrapper -->
+             <div class="form-fields-wrapper">
+                 <div class="input-box">
+                     <label for="name">Name</label>
+                     <input type="text" id="name" />
+
+                     <label for="email">Email</label>
+                     <input type="email" id="email" />
+                 </div>
+                 <div class="message-box">
+                     <label for="message">Message</label>
+                     <textarea
+                         id="message"
+                         cols="30"
+                         rows="6"
+                         placeholder="Say hello..."
+                     ></textarea>
+                 </div>
+             </div>
+             <!-- form submit button -->
+             <button>Submit</button>
+         </form>
+     </div>
+ </section>
+</main>
+
+<!-- Footer starts here -->
+<footer>
+ <div class="footer-container">
+     <p>
+         Made with
+         <span class="heart-icon">♥</span> by Omar | 
+         <a href="https://github.com/umuro24" target="_blank">GitHub</a>
+     </p>
+ </div>
+</footer> 
+    </body>
+</html>
+
